@@ -3,7 +3,7 @@ title: Word cards
 summary: Simple phonics flashcards for early readers. Just the word, big and clear, with no ads, accounts or app to install.
 img: /assets/img/portfolio/word-game.png
 link: https://forkthis.co.uk/word-game/
-order: 6
+order: 7
 date: 2026-11-21
 tags: [Kids, JavaScript, Fun]
 ---

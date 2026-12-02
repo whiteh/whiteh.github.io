@@ -3,7 +3,7 @@ title: Bargain Hunt Daily
 summary: A daily puzzle made from real Bargain Hunt lots. Pick the three you think made the most at auction, then see how you did.
 img: /assets/img/portfolio/bargain-hunt-daily.png
 link: https://bargain-hunt-daily.pages.dev/
-order: 7
+order: 1
 date: 2026-11-22
 tags: [Games, JavaScript, Python, Docker]
 ---
