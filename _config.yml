@@ -1,12 +1,12 @@
 # Site
 title: forkthis
-tagline: "Mark Greenwood"
+tagline: "Side projects"
 description: >-
-  Mark Greenwood, a developer working across streamed data, machine learning,
-  web applications and application security. Projects and notes.
+  Side projects and notes on streamed data, machine learning, web applications
+  and application security.
 url: "https://forkthis.co.uk"
 author:
-  name: Mark Greenwood
+  name: Mark
 avatar: https://en.gravatar.com/userimage/110637740/2562b2dfcd0050f6cb9e7511f655ebdc.jpg
 
 # Navigation (in order)
