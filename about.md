@@ -19,7 +19,3 @@ checking the results rather than taking them on faith, and keeping security and 
 mind from the start.
 
 You can see them all on the [projects page]({{ '/#projects' | relative_url }}).
-
-## Get in touch
-
-I'm on [GitHub](https://github.com/whiteh) and [LinkedIn](https://www.linkedin.com/in/greenwma/).
